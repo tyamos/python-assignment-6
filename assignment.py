@@ -11,7 +11,9 @@ def task1_sum_of_two_numbers(a, b):
     and returns their sum.
     Test the function by calling it with different numbers.
     """
-    pass
+def sum_of_two_numbers(a, b):
+    return a + b 
+print(sum_of_two_numbers(10, 10))
 
 
 # 2
@@ -21,7 +23,9 @@ def task2_square_number(n):
     Write a function that accepts a number and returns its square.
     Example: square_number(5) → 25
     """
-    pass
+def square_number(n):
+    return n * n 
+print(square_number(10))
 
 
 # 3
@@ -31,7 +35,9 @@ def task3_greet_user(name):
     Write a function that accepts a person's name as a parameter
     and prints a greeting message like: "Hello, John!"
     """
-    pass
+def greet_user(name):
+    print(f"Hello, {name}!")
+greet_user("TyAmos")
 
 
 # 4
@@ -42,7 +48,9 @@ def task4_area_of_rectangle(length, width):
     and returns its area.
     Formula: area = length * width
     """
-    pass
+def area_of_rec(length, width):
+    return length * width
+print(area_of_rec(100, 60))
 
 
 # 5
@@ -53,7 +61,9 @@ def task5_perimeter_of_square(side):
     and returns its perimeter.
     Formula: perimeter = 4 * side
     """
-    pass
+def perimeter_of_square(side):
+    return 4 * side 
+print(perimeter_of_square(100))
 
 
 # 6
@@ -63,7 +73,9 @@ def task6_celsius_to_fahrenheit(celsius):
     Write a function that converts a temperature from Celsius to Fahrenheit.
     Formula: (celsius * 9/5) + 32
     """
-    pass
+def celsius_to_fahrenheit(celsius): 
+    return (celsius * 9/5) + 32
+print(celsius_to_fahrenheit(95))
 
 
 # 7
@@ -73,7 +85,11 @@ def task7_find_max(a, b, c):
     Write a function that accepts three numbers as parameters
     and returns the largest number.
     """
-    pass
+def find_max(a, b, c): 
+   return max(a, b, c)
+largest_number = find_max(100, 50, 101)
+
+print(largest_number) 
 
 
 # 8
@@ -83,8 +99,12 @@ def task8_even_or_odd(n):
     Write a function that accepts a number and returns
     "Even" if the number is even, and "Odd" if the number is odd.
     """
-    pass
-
+def even_or_odd(n):
+    if n % 2 == 0: 
+	    return "Even Number"
+    else:
+	    return "Odd Number"
+print(even_or_odd(20))
 
 # 9
 def task9_count_vowels(word):
@@ -94,8 +114,13 @@ def task9_count_vowels(word):
     and returns the number of vowels (a, e, i, o, u) in the word.
     Example: count_vowels("apple") → 2
     """
-    pass
-
+    vowels = vowels = ('a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U')
+    count = 0 
+    for letter in word:
+	    if letter in vowels:
+		    count += 1
+    return count
+print(task9_count_vowels("Mango"))
 
 # 10
 def task10_multiply_list(numbers):
@@ -105,7 +130,12 @@ def task10_multiply_list(numbers):
     and returns the product of all the numbers in the list.
     Example: multiply_list([1, 2, 3, 4]) → 24
     """
-    pass
+    product = 1  
+    for num in numbers:
+	    product *= num 
+    return product
+
+print(task10_multiply_list([30, 12, 20, 4])) 
 
 
 # 11
